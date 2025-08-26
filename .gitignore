@@ -1,0 +1,47 @@
+# ==========================
+# Node.js Standard
+# ==========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+*.log
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+.env.*.local
+
+# ==========================
+# Prisma
+# ==========================
+# Jangan commit hasil generate Prisma Client
+/src/generated/prisma/
+
+# Boleh commit schema.prisma dan migrations/
+# Jadi jangan ignore folder prisma/
+# (hapus /prisma/ kalau sebelumnya ada)
+
+# ==========================
+# Build / Output
+# ==========================
+dist/
+build/
+coverage/
+
+# ==========================
+# Editor & Tools
+# ==========================
+.vscode/
+.idea/
+*.swp
+
+# ==========================
+# Misc
+# ==========================
+.DS_Store
+Thumbs.db
+test.http
